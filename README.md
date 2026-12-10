@@ -44,4 +44,4 @@ O Trofix não é afiliado à Valve nem à Steam. Steam é marca registrada da Va
 
 ---
 
-Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
+Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Rukko](https://github.com/spawnix-org/rukko) (xadrez) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Preza](https://github.com/spawnix-org/preza) (promoções da Steam) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
